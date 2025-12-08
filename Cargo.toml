@@ -1,18 +1,12 @@
 [package]
 name = "d2preview"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "A TUI tool for previewing D2 diagrams in the terminal"
 license = "MIT"
 authors = ["Oli Sturm <oliver@oliversturm.com>"]
 repository = "https://github.com/oliversturm/d2preview"
 homepage = "https://github.com/oliversturm/d2preview"
-
-[package.metadata.wix]
-upgrade-guid = "22F3314E-FF16-4622-8080-209317F7296A"
-path-guid = "1A269B46-DFE4-43DE-83A1-07DECEC69CC4"
-license = false
-eula = false
 
 [dependencies]
 anyhow = "1.0.100"
