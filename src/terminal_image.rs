@@ -676,10 +676,11 @@ fn detect_cell_pixels() -> Option<(u32, u32)> {
         let fd = std::io::stdout().as_raw_fd();
 
         // TIOCGWINSZ = 0x5413 on Linux, 0x40087468 on macOS
+        // Use Ioctl type which varies by platform (c_ulong on glibc, c_int on musl)
         #[cfg(target_os = "macos")]
         const TIOCGWINSZ: libc::c_ulong = 0x40087468;
         #[cfg(target_os = "linux")]
-        const TIOCGWINSZ: libc::c_ulong = 0x5413;
+        const TIOCGWINSZ: libc::Ioctl = 0x5413;
 
         let result = unsafe { libc::ioctl(fd, TIOCGWINSZ, &mut ws) };
 
