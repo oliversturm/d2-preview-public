@@ -2,6 +2,8 @@
 
 A terminal-based preview tool for [D2](https://d2lang.com/) diagrams. Browse `.d2` files in a TUI file browser and see rendered previews directly in your terminal.
 
+![d2preview screenshot](assets/screenshot.png)
+
 ## Features
 
 - **File browser**: Navigate directories with vim-style keybindings (hjkl, g/G, PgUp/PgDn)
