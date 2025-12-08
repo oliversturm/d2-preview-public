@@ -18,17 +18,47 @@ A terminal-based preview tool for [D2](https://d2lang.com/) diagrams. Browse `.d
 
 ## Installation
 
+### Homebrew (macOS/Linux)
+
+```bash
+brew install oliversturm/d2preview/d2preview
+```
+
+### Shell script (macOS/Linux)
+
+```bash
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/oliversturm/d2preview/releases/latest/download/d2preview-installer.sh | sh
+```
+
+### PowerShell (Windows)
+
+```powershell
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/oliversturm/d2preview/releases/latest/download/d2preview-installer.ps1 | iex"
+```
+
+### npm
+
+```bash
+npm install -g d2preview
+```
+
+### Cargo
+
 ```bash
 cargo install d2preview
 ```
 
-Or build from source:
+### From source
 
 ```bash
-git clone https://github.com/youruser/d2preview
+git clone https://github.com/oliversturm/d2preview
 cd d2preview
 cargo build --release
 ```
+
+### Pre-built binaries
+
+Download pre-built binaries for your platform from the [releases page](https://github.com/oliversturm/d2preview/releases).
 
 ## Usage
 
